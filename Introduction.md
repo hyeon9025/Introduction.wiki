@@ -3,3 +3,11 @@
 ![다운로드](https://github.com/hyeon9025/Introduction/assets/144086829/180cc23a-17a2-49fd-95d4-5c540520c613)
 
 
+***
+숙제 #01
+
+- github 에 가입하고 wiki 페이지에 자기 소개 올리기
+
+- 다른 친구 1명을 골라서 wiki 페이지에 가서 자기소개 되어 있는지 확인하고 spread sheet에 O, X, ? 표시하기
+
+제출기한 : 9월 8일 (오후 11시59분까지)
